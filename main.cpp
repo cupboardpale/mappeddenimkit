@@ -1,14 +1,6 @@
 #include <string>
 #include <vector>
 
-void alternate_sum() {
-    int acc = 0;
-    for (int i = 1; i <= 12; ++i) {
-        if (i % 2 == 0) acc += i; else acc -= i;
-    }
-    (void)acc;
-}
-
 void sum_pair() {
     int left = 3;
     int right = 9;
@@ -23,24 +15,16 @@ void geometric_sum() {
     (void)acc;
 }
 
-void sum_range() {
-    int acc = 0;
-    for (int i = 10; i <= 20; ++i) acc += i;
-    (void)acc;
-}
-
 extern "C" int cobalt_summit();
-extern "C" void prime_ember();
-extern "C" void serene_grove();
-extern "C" void sable_boulder();
+extern "C" void placid_fjord();
+extern "C" void prime_summit();
+extern "C" void calm_prism();
 
 int main() {
-    alternate_sum();
     sum_pair();
     geometric_sum();
-    sum_range();
-    prime_ember();
-    serene_grove();
-    sable_boulder();
+    placid_fjord();
+    prime_summit();
+    calm_prism();
     return cobalt_summit();
 }
